@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>Automation</h2>
+
+        <ul>
+
+            <li>Feed Analysis</li>
+            <li>Toxic Detection</li>
+            <li>Branding Report</li>
+
+        </ul>
+
+    </div>
+
+    <div class="main">
+
+        <h1>LinkedIn Feed Dashboard</h1>
+
+        <button onClick="analyze()">
+            Analyze feed
+        </button>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Feed Score</h3>
+                <h1 id="score">0%</h1>
+            </div>
+
+            <div class="card">
+                <h3>Hiring Posts</h3>
+                <h1 id="hiring">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Technical Posts</h3>
+                <h1 id="technical">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Motivational Posts</h3>
+                <h1 id="motivational">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Other Posts</h3>
+                <h1 id="other">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Toxic Posts</h3>
+                <h1 id="toxic">0</h1>
+            </div>
+
+        </div>
+        <div style="
+            width:900px;
+            height:450px;
+            margin:50px auto;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        ">
+            <canvas id="feedChart"></canvas>
+        </div>
+    </div>
+
+    </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        loadDashboard()
+    </script>
+
+</body>
+
+</html>

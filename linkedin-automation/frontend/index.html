@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LinkedIn Automation Home</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+        }
+
+        .header {
+            background: #0077b5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #0077b5;
+            border: none;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #005f8d;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <h1>LinkedIn Automation System</h1>
+        <p></p>
+
+    </div>
+
+    <div class="container">
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Automatic Login</h3>
+
+                <p>Login to LinkedIn and start automated scrolling</p>
+
+                <button onclick="autoLogin()">Start Automation</button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Schedule Automation</h3>
+
+                <p>Set time for automatic LinkedIn login</p>
+
+                <button onclick="openSchedule()">Schedule</button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Dashboard</h3>
+
+                <p></p>
+
+                <button onclick="openDashboard()">Open Dashboard</button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Feed Report</h3>
+
+                <p>View feed reports</p>
+
+                <button onclick="openReport()">View Report</button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Domain Specific Report</h3>
+
+                <p></p>
+
+                <button onclick="analyze()">Analyze Feed</button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Logout</h3>
+
+                <p>Logout from the system</p>
+
+                <button onclick="logout()">Logout</button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
